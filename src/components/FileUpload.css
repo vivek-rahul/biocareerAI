@@ -1,0 +1,39 @@
+.file-upload {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.file-upload.drag-active {
+  outline: 2px dashed var(--primary);
+  outline-offset: 2px;
+  border-radius: 0.5rem;
+}
+
+.upload-btn {
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  font-size: 1.2rem;
+  padding: 0.4rem 0.6rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.upload-btn:hover:not(:disabled) {
+  background: var(--hover);
+}
+
+.upload-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.upload-status {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  max-width: 12rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
